@@ -138,8 +138,8 @@ class MicroWalkControl():
 
         x += self.MAP_XS
         y += self.MAP_YS
-        x = np.int(x)
-        y= np.int(y)
+        x = int(x)
+        y= int(y)
     #   gtk.mainiteration()
         return self.engine.toolDown(self.engineTools.index(tool), x, y)
 
